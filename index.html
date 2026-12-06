@@ -22,6 +22,62 @@ section{padding:78px 0}.sketch-showcase{position:relative;overflow:hidden;backgr
 .home-gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:28px}.home-gallery-card{margin:0;padding:8px;background:#1b1916;border:1px solid #51432d;border-radius:10px;box-shadow:0 8px 24px #0008;transition:.25s}.home-gallery-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 0 22px #c9a45c33}.home-gallery-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#242019}.home-gallery-card figcaption{text-align:center;padding:9px 2px 3px;color:var(--muted);font:13px Georgia}.home-gallery-empty{display:none;text-align:center;margin-top:24px;padding:20px;border:1px dashed #6d5835;border-radius:9px;color:var(--muted);font-size:12px;line-height:1.7}@media(max-width:850px){.home-gallery-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.home-gallery-grid{grid-template-columns:repeat(2,1fr);gap:10px}}\nfooter{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.gold{color:var(--gold)}
 @media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#171512;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.links.show{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.artist-grid,.order-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{min-height:340px}.artist-grid{gap:30px}.artist-copy{text-align:center}}
 @media(max-width:560px){section{padding:58px 0}.stats{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.review-grid{grid-template-columns:1fr}.hero h1{font-size:47px}.hero-art{min-height:300px}}
+
+/* WARM IVORY PAPER THEME */
+:root{--bg:#f5f0e6;--panel:#fffaf1;--paper:#342b20;--gold:#a87932;--muted:#786d5d;--line:#d9cdb9}
+body{background-color:var(--bg);background-image:radial-gradient(ellipse at 15% 8%,#fffdf7 0,transparent 48%),radial-gradient(ellipse at 85% 80%,#e9dfcd55 0,transparent 45%),repeating-linear-gradient(0deg,#8d76500a 0,#8d76500a 1px,transparent 1px,transparent 4px);color:var(--paper)}
+header{background:#f8f3e9ed;border-bottom-color:var(--line)}
+.brand{color:#956a2d}.brand small{color:#827665}
+.links{color:#514638}.links a:hover{color:#9b702f}
+.menu{color:#4a3d2e;border-color:#d1c2a9}
+.btn{background:linear-gradient(120deg,#d9b675,#b8873e);border-color:#a87932;color:#2e2418;box-shadow:0 4px 12px #8b67251c}
+.btn.outline{background:transparent;color:#8b632b}
+.hero{background:radial-gradient(ellipse at 78% 35%,#d8c49a55,transparent 42%),linear-gradient(120deg,#f8f4eb,#eee5d5 58%,#f7f1e6)}
+.hero h1,.showcase-heading h2,.section-head h2,.artist-copy h2,.form-card h3,.contact-card h3,.review-form h3{color:#382d20}
+.hero p,.section-head p,.showcase-heading p,.artist-copy p,.hint,.contact-card p{color:#766b5c}
+.hero .actions .btn{background:linear-gradient(120deg,#e5c98f,#c39a56 55%,#a87932);color:#2e2418;border-color:#a87932;box-shadow:inset 0 1px 0 #fff9,0 4px 0 #8a632b,0 12px 25px #9e793333}
+.call-artist-btn{background:linear-gradient(145deg,#fffaf1,#eee4d2);border-color:#c8ae7e;color:#403426;box-shadow:0 8px 20px #765c3215}
+.call-artist-btn strong{color:#8a622b}.call-artist-btn small{color:#786d5d}.call-icon{background:#c49a56;color:#2d2419}
+.hero-artist-photo{background:#e9dfcf;border-color:#b48b4b;box-shadow:0 22px 55px #69553624}
+.hero-artist-photo:before{border-color:#b48b4b88}
+.stamp{background:#c49a56;color:#2e2418}
+.sketch-showcase{background:linear-gradient(135deg,#f1e9da,#faf6ed 55%,#eee3d1);border-color:#d4c19e}
+.sketch-showcase:before,.sketch-showcase:after{border-color:#a8793220}
+.sketch-style-card{background:linear-gradient(145deg,#fffaf1,#eee5d7);border-color:#d8c8ad;box-shadow:0 12px 28px #6e57301a}
+.sketch-style-card h3{color:#493a29}.sketch-style-card p{color:#786d5d}
+.section-head .eyebrow,.eyebrow{color:#9b702f}
+.stats{background:#d8cbb7;border-color:#d8cbb7}
+.stat{background:#fffaf1}.stat b{color:#9b702f}.stat span{color:#786d5d}
+.dark-section{background:#eee6d8}
+.filters .filter{color:#786d5d;border-color:#d4c6ae}
+.filter.active,.filter:hover{border-color:#a87932;color:#8a622b}
+.profile{background:linear-gradient(145deg,#fffaf1,#eee4d3);border-color:#c8ae7e;box-shadow:0 12px 28px #6e57301a}
+.profile-img{background:#e8decd;border-color:#fffaf1}
+.profile-caption h3{color:#3b3023}.profile-caption p{color:#9b702f}
+.feature{background:#fffaf1;border-color:#dfd3c0}.feature b{color:#946a30}.feature span{color:#786d5d}
+.form-card,.contact-card{background:#fffaf1;border-color:#d9cbb4;box-shadow:0 12px 30px #6b55301a}
+.field label{color:#5d5040}
+.field input,.field select,.field textarea{background:#f8f3e9;border-color:#d5c7af;color:#382d20}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#a87932}
+.field input::placeholder,.field textarea::placeholder{color:#9a8e7c}
+.contact-link{border-color:#e2d7c6;color:#514536}.contact-link strong{color:#946a30}
+.contact-icon{background:#c49a561b;border-color:#c49a5655}
+.review-portal{background:linear-gradient(115deg,#ead7b4,#d8bd8d 48%,#c9a66b);border-color:#a87932;box-shadow:inset 0 1px 0 #fff8,0 0 0 1px #a8793222,0 10px 26px #7b5d2b22}
+.review-portal:after,.review-portal .rp-stars,.review-portal .rp-arrow{color:#5b3f19}
+.review-portal .rp-title{color:#342719;text-shadow:none}.review-portal .rp-sub{color:#604b2e}
+.review-portal:hover{background:linear-gradient(115deg,#f0dfbf,#dfc493 52%,#d1b078);border-color:#8e6428;box-shadow:0 12px 28px #7b5d2b33}
+.review{background:#fffaf1;border-color:#ded2bf}.review p{color:#645747}.review b{color:#493b2a}
+.stars{color:#a87932}
+.review-form{background:#f9f4ea;border-color:#d9cbb4}
+.home-gallery-card{background:#fffaf1;border-color:#d8c8ad;box-shadow:0 8px 22px #6b55301a}
+.home-gallery-card figcaption{color:#786d5d}
+.home-gallery-empty{border-color:#cbb895;color:#786d5d}
+footer{border-color:#d9cdb9;color:#786d5d}
+.foot .gold,footer .gold{color:#946a30}
+.art-symbol{background:radial-gradient(circle,#e5d7bd,#f8f2e7 68%);border-color:#b48b4b;box-shadow:0 20px 55px #6b553022}
+.art-symbol span{color:#9b702f}.art-symbol small{color:#786d5d}
+@media(max-width:850px){.links{background:#f8f3e9;border-color:#d9cdb9}}
+
 </style>
 </head>
 <body>
