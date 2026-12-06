@@ -74,7 +74,7 @@ section{padding:78px 0}.section-head{text-align:center;margin:0 auto 36px;max-wi
 </div></section>
 
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> <span class="gold">KUNWAR THE ART KING</span>. All rights reserved.</span><span>Created for art, memories & meaningful moments.</span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> <span class="gold">KUNWAR THE ART KING</span>. All rights reserved.</span><span>Created for art, memories & meaningful moments.</span></div><div class="wrap" style="text-align:center;margin-top:18px;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.4px">Developed by <strong style="color:var(--gold);font-weight:700">Amrit Singh (Web Developer)</strong></div></footer>
 <script>
 const homeGrid=document.getElementById("homePhotoGrid");let homePhotoCount=0;
 for(let i=1;i<=30;i++){const fig=document.createElement("figure");fig.className="home-gallery-card";const img=document.createElement("img");img.src="photo"+i+".jpg";img.alt="Sketch artwork "+i;img.loading="lazy";img.addEventListener("load",()=>{homePhotoCount++;});img.addEventListener("error",()=>{fig.remove();if(!homeGrid.children.length)document.getElementById("homeGalleryEmpty").style.display="block";});const cap=document.createElement("figcaption");cap.textContent="Artwork "+String(i).padStart(2,"0");fig.append(img,cap);homeGrid.append(fig);}
