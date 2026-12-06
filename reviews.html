@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100e">
+<title>Customer Reviews & Photo Showcase | Kunwar The Art King</title>
+<style>
+:root{--bg:#11100e;--panel:#1b1916;--paper:#f4efe5;--gold:#c9a45c;--muted:#b9b1a4;--line:#39342c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#4b3b211f,transparent 45%),var(--bg);color:var(--paper);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{border-bottom:1px solid var(--line);background:#11100eee;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font: bold 17px Georgia;color:var(--gold);letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font:9px Arial;letter-spacing:3px;margin-top:4px}.back{border:1px solid #80663a;padding:10px 15px;border-radius:5px;color:var(--gold);font-size:12px}
+.hero{text-align:center;padding:70px 0 38px}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}.hero h1{font:clamp(34px,5vw,54px) Georgia;margin:14px 0}.hero h1 span{color:var(--gold);font-style:italic}.hero p{max-width:620px;margin:auto;color:var(--muted);line-height:1.8;font-size:14px}
+.section-title{text-align:center;margin:28px 0}.section-title h2{font:32px Georgia;margin:10px 0}.section-title p{color:var(--muted);font-size:13px;line-height:1.7}
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 75px}.photo-card{background:linear-gradient(145deg,#29241b,#171512);border:1px solid #66512f;padding:9px;border-radius:8px;box-shadow:0 8px 28px #0007;transition:.25s}.photo-card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 0 22px #c9a45c33,0 16px 34px #0008}.photo-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:linear-gradient(135deg,#28231b,#12110f)}.photo-card figcaption{text-align:center;padding:10px 3px 4px;color:var(--muted);font:13px Georgia}
+.empty-note{display:none;text-align:center;padding:25px;border:1px dashed #6d5835;color:var(--muted);font-size:12px;line-height:1.7;margin-bottom:70px}
+.review-area{padding:55px 0;background:#171512;border-top:1px solid var(--line)}.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review{border:1px solid var(--line);background:#1d1a16;padding:22px;border-radius:6px}.stars{color:var(--gold);letter-spacing:3px}.review p{font:italic 15px/1.7 Georgia;color:#ddd3c4}.review b{font-size:12px}.cta{text-align:center;padding:48px 0 65px}.cta a{display:inline-block;padding:13px 22px;background:var(--gold);color:#17130d;font-weight:bold;border-radius:5px;font-size:13px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:11px;text-align:center}
+@media(max-width:800px){.photo-grid{grid-template-columns:repeat(3,1fr)}.reviews{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.photo-grid{grid-template-columns:repeat(2,1fr);gap:10px}.reviews{grid-template-columns:1fr}.hero{padding:52px 0 28px}.section-title h2{font-size:27px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html">KUNWAR THE ART KING<small>THE ART OF YOUR MEMORIES</small></a><a class="back" href="index.html">← Back to Home</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Real moments • Thoughtful art</div><h1>Customer <span>Reviews & Ratings</span></h1><p>Explore the artwork showcase and read feedback. Every sketch is created with care and attention to detail.</p></div></section>
+<section class="wrap"><div class="section-title"><div class="eyebrow">Photo showcase</div><h2>Sketch Collection</h2><p>Up to 30 artwork photos can be displayed here.</p></div>
+<div class="photo-grid" id="photoGrid"></div><div class="empty-note" id="emptyNote">No showcase photos have been added yet. Upload your images to the repository root using the names <b>photo1.jpg</b> through <b>photo30.jpg</b>. Only available photos will appear here.</div>
+</section>
+<section class="review-area"><div class="wrap"><div class="section-title"><div class="eyebrow">Kind words</div><h2>Customer Feedback</h2><p>Some sample layout cards are shown below. Replace these with genuine customer feedback before publishing.</p></div>
+<div class="reviews"><article class="review"><div class="stars">★★★★★</div><p>“The sketch made a lovely keepsake. The details and finish felt personal.”</p><b>Customer feedback</b></article><article class="review"><div class="stars">★★★★★</div><p>“A thoughtful gift idea. The artwork was created with care.”</p><b>Customer feedback</b></article><article class="review"><div class="stars">★★★★★</div><p>“A memorable personalised artwork experience.”</p><b>Customer feedback</b></article></div>
+</div></section>
+<div class="cta"><a href="https://wa.me/917565967174" target="_blank" rel="noopener">Order Your Custom Sketch ↗</a></div>
+</main>
+<footer>© <span id="year"></span> KUNWAR THE ART KING · Shyam Singh</footer>
+<script>
+const grid=document.getElementById("photoGrid");let loaded=0;
+for(let i=1;i<=30;i++){
+ const figure=document.createElement("figure");figure.className="photo-card";
+ const img=document.createElement("img");img.src="photo"+i+".jpg";img.alt="Sketch artwork "+i;img.loading="lazy";
+ img.addEventListener("load",()=>{loaded++;});
+ img.addEventListener("error",()=>{figure.remove();if(!grid.children.length)document.getElementById("emptyNote").style.display="block";});
+ const cap=document.createElement("figcaption");cap.textContent="Artwork "+String(i).padStart(2,"0");
+ figure.append(img,cap);grid.append(figure);
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
