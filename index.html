@@ -78,12 +78,25 @@ footer{border-color:#d9cdb9;color:#786d5d}
 .art-symbol span{color:#9b702f}.art-symbol small{color:#786d5d}
 @media(max-width:850px){.links{background:#f8f3e9;border-color:#d9cdb9}}
 
+
+/* SOCIAL + ART INSPIRATION FINISH */
+.inspiration-photo{display:block;width:100%;height:210px;object-fit:cover;border-radius:8px;filter:saturate(.75) contrast(1.03)}
+.inspiration-visual{height:210px;position:relative;overflow:hidden;border-radius:8px;background:linear-gradient(145deg,#e8ddc9,#b9a98d);filter:grayscale(.35)}
+.paper-sheet{position:absolute;width:58%;height:78%;left:21%;top:10%;background:repeating-linear-gradient(0deg,#d8d0c2 0 1px,transparent 1px 19px),#f7f1e6;border:1px solid #8b7b63;box-shadow:8px 9px 18px #3d302744;transform:rotate(-5deg)}
+.paper-sheet:before{content:"✎";position:absolute;left:23%;top:12%;font:76px Georgia;color:#5d5549;transform:rotate(-16deg)}
+.paper-pencil{position:absolute;width:8px;height:78%;right:21%;top:12%;background:linear-gradient(90deg,#a67b42,#e0c38b,#77542b);transform:rotate(25deg);border-radius:4px;box-shadow:0 0 4px #46351f}
+.paper-caption,.portrait-caption{position:absolute;bottom:13px;left:15px;font:700 9px Arial;letter-spacing:2px;color:#4b4030}
+.portrait-visual{background:radial-gradient(ellipse at 50% 40%,#f2e9d9,#b9aa92)}
+.portrait-oval{position:absolute;width:112px;height:142px;left:calc(50% - 56px);top:22px;border:3px solid #51483b;border-radius:48% 48% 45% 45%;box-shadow:inset 8px 0 0 -6px #726654,inset -9px 0 0 -7px #726654}
+.portrait-oval:before{content:"";position:absolute;left:21px;right:21px;top:55px;height:22px;border-top:2px solid #5b5143;border-bottom:1px solid #6b604f;border-radius:50%}
+.portrait-neck{position:absolute;width:145px;height:45px;left:calc(50% - 72px);bottom:15px;border:2px solid #625747;border-bottom:0;border-radius:65% 65% 0 0}
+@media(max-width:560px){.inspiration-photo,.inspiration-visual{height:190px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#home" aria-label="Kunwar The Art King">KUNWAR THE ART KING<small>THE ART OF YOUR MEMORIES</small></a>
-<nav class="links" id="navlinks"><a href="#home">Home</a><a href="#artist">Artist</a><a href="#reviews">Reviews</a><a href="#order">Order</a><a href="#home-gallery">Gallery</a></nav>
+<nav class="links" id="navlinks"><a href="#home">Home</a><a href="#artist">Artist</a><a href="#reviews">Reviews</a><a href="#order">Order</a><a href="#home-gallery">Gallery</a><a href="social.html">Social</a></nav>
 <button class="menu" onclick="document.getElementById('navlinks').classList.toggle('show')">☰</button>
 <a class="btn small" href="#order">Order a Sketch</a>
 </div></header>
@@ -118,10 +131,11 @@ footer{border-color:#d9cdb9;color:#786d5d}
 <div class="field"><label>Budget (₹)</label><input name="budget" placeholder="Your expected budget"></div>
 <div class="field full"><label>Reference photo (optional)</label><input name="photo" type="file" accept="image/*"><span style="font-size:10px;color:#aaa;display:block;margin-top:6px">The selected photo is not uploaded by this website. Attach it manually in WhatsApp after redirect.</span></div>
 <div class="field full"><label>Additional instructions</label><textarea name="notes" placeholder="Tell us about the pose, background, deadline or any special request..."></textarea></div>
-</div><button class="btn" type="submit">Send Order on WhatsApp ↗</button></form></div>
+</div><button class="btn" type="submit">Send Order on WhatsApp ↗</button><a class="btn outline" style="width:100%;margin-top:10px" href="https://www.facebook.com/shyam.rajput.219314" target="_blank" rel="noopener">Book via Facebook ↗</a><p style="font-size:10px;color:var(--muted);line-height:1.6;margin:9px 0 0">Facebook option opens the artist profile. Send your order details there to confirm your booking.</p></form></div>
 <aside class="contact-card"><h3>Let's create something special.</h3><p>Have a question before ordering? Contact Shyam Singh directly or explore the artist's Instagram work.</p>
 <a class="contact-link" href="https://wa.me/917565967174" target="_blank" rel="noopener"><span class="contact-icon">☏</span><span><strong>WhatsApp</strong>+91 75659 67174</span></a>
 <a class="contact-link" href="https://www.instagram.com/shyam_rajput__001_?fqnt=ZXZ1aGE2aHh6dzkw" target="_blank" rel="noopener"><span class="contact-icon">◎</span><span><strong>Instagram</strong>@shyam_rajput__001_</span></a>
+<a class="contact-link" href="https://www.facebook.com/shyam.rajput.219314" target="_blank" rel="noopener"><span class="contact-icon">f</span><span><strong>Facebook</strong>Shyam Rajput</span></a>
 <div style="margin-top:22px;padding:15px;border:1px solid #5c4b2f;background:#c9a45c0c"><div class="gold" style="font:italic 18px Georgia">“A sketch is a memory made visible.”</div><p style="margin-bottom:0;font-size:11px">KUNWAR THE ART KING</p></div>
 </aside></div></div></section>
 
@@ -130,6 +144,8 @@ footer{border-color:#d9cdb9;color:#786d5d}
 <div class="home-gallery-grid" id="homePhotoGrid"></div>
 <div class="home-gallery-empty" id="homeGalleryEmpty">Gallery photos abhi add nahi ki gayi hain. Homepage par photos dikhane ke liye repository ke root folder mein <b>photo1.jpg</b> se <b>photo30.jpg</b> tak images upload karein.</div>
 </div></section>
+
+<section class="dark-section" id="artist-inspiration"><div class="wrap"><div class="section-head"><div class="eyebrow">Behind the art</div><h2>A glimpse into the creative world</h2><p>Sketching tools, paper textures and the little details that bring a portrait to life. These are inspiration visuals, not customer commissions.</p></div><div class="sketch-style-grid inspiration-grid"><article class="sketch-style-card"><img class="inspiration-photo" src="https://images.unsplash.com/photo-1758521232750-909a8b065963?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Artist working on a pencil portrait" loading="lazy"><h3>The Drawing Process</h3><p>A close-up look at pencil work and creative practice.</p></article><article class="sketch-style-card"><div class="inspiration-visual paper-visual" role="img" aria-label="Pencil sketchbook and drawing tools illustration"><span class="paper-sheet"></span><span class="paper-pencil"></span><span class="paper-caption">STUDY • SHADE • CREATE</span></div><h3>Sketchbook Studies</h3><p>Practice lines, shading and careful observation.</p></article><article class="sketch-style-card"><div class="inspiration-visual portrait-visual" role="img" aria-label="Decorative pencil portrait illustration"><span class="portrait-oval"></span><span class="portrait-neck"></span><span class="portrait-caption">GRAPHITE PORTRAIT</span></div><h3>Portrait Details</h3><p>Fine lines and tonal depth make every portrait unique.</p></article></div><div style="text-align:center;margin-top:28px"><a class="btn" href="social.html">Explore Artist Social Pages ↗</a></div></div></section>
 
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> <span class="gold">KUNWAR THE ART KING</span>. All rights reserved.</span><span>Created for art, memories & meaningful moments.</span></div><div class="wrap" style="text-align:center;margin-top:18px;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.4px">Developed by <strong style="color:var(--gold);font-weight:700">Amrit Singh (Web Developer)</strong></div></footer>
