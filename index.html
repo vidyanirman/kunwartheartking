@@ -102,6 +102,30 @@ footer{border-color:#d9cdb9;color:#786d5d}
 .social-portal-arrow{color:#946a30;font-size:22px;font-weight:600}
 @media(max-width:560px){.social-portal{width:100%;min-height:68px;margin-top:14px;padding:11px 13px}.social-portal-copy strong{font-size:15px}.social-portal-copy small{font-size:9px}}
 </style>
+
+<style id="artist-portal-tabs-upgrade">
+#artist-portals{position:relative;isolation:isolate;overflow:hidden;padding:68px 0 76px;background:radial-gradient(ellipse at 8% 12%,#c9a45c20,transparent 35%),radial-gradient(ellipse at 92% 88%,#8f6a3420,transparent 34%),linear-gradient(145deg,#211b12,#11100e 65%,#1b160f);border-top:1px solid #806235;border-bottom:1px solid #806235}
+#artist-portals:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(45deg,transparent 48%,#d6b87514 49%,#d6b87514 50%,transparent 51%);background-size:34px 34px}
+.artist-portal-heading{position:relative;z-index:1;text-align:center;max-width:650px;margin:0 auto 28px}
+.artist-portal-heading .eyebrow{color:#e0bd78}
+.artist-portal-heading h2{font:clamp(29px,4vw,43px) Georgia,serif;color:#fff4df;margin:12px 0}
+.artist-portal-heading p{color:#c2b49d;font-size:13px;line-height:1.7}
+.artist-portal-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.artist-portal-tab{--portal-accent:#e2b968;position:relative;min-height:116px;display:flex;align-items:center;gap:13px;padding:17px 15px;border:1px solid color-mix(in srgb,var(--portal-accent) 38%,transparent);border-radius:15px;background:linear-gradient(145deg,color-mix(in srgb,var(--portal-accent) 12%,#241d13),#15120e 76%);color:#fff3dc!important;box-shadow:0 12px 28px #0005;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.artist-portal-tab:after{content:"";position:absolute;width:100px;height:100px;right:-48px;top:-54px;border-radius:50%;background:var(--portal-accent);opacity:.12;filter:blur(2px);transition:transform .3s,opacity .3s}
+.artist-portal-tab:hover{transform:translateY(-5px);border-color:var(--portal-accent);box-shadow:0 17px 35px #0008,0 0 22px color-mix(in srgb,var(--portal-accent) 18%,transparent)}
+.artist-portal-tab:hover:after{transform:scale(1.6);opacity:.2}
+.artist-portal-icon{position:relative;z-index:1;flex:0 0 43px;width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:color-mix(in srgb,var(--portal-accent) 19%,#19150f);border:1px solid color-mix(in srgb,var(--portal-accent) 50%,transparent);color:var(--portal-accent);font-size:20px;font-weight:800}
+.artist-portal-copy{position:relative;z-index:1;min-width:0}
+.artist-portal-copy strong{display:block;font:17px Georgia,serif;color:#fff4df}
+.artist-portal-copy small{display:block;margin-top:5px;color:#bcae98;font-size:10px;line-height:1.45}
+.artist-portal-arrow{margin-left:auto;position:relative;z-index:1;color:var(--portal-accent);font-size:18px}
+.artist-portal-tab:nth-child(2){--portal-accent:#91c9b0}.artist-portal-tab:nth-child(3){--portal-accent:#d9a0e8}.artist-portal-tab:nth-child(4){--portal-accent:#e7a18a}.artist-portal-tab:nth-child(5){--portal-accent:#e6c66e}.artist-portal-tab:nth-child(6){--portal-accent:#91b9ed}.artist-portal-tab:nth-child(7){--portal-accent:#e88c9a}.artist-portal-tab:nth-child(8){--portal-accent:#9bd5a0}
+@media(max-width:850px){.artist-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#artist-portals{padding:54px 0 62px}.artist-portal-grid{gap:9px}.artist-portal-tab{min-height:91px;padding:12px 10px;gap:9px;border-radius:12px}.artist-portal-icon{width:35px;height:35px;flex-basis:35px;border-radius:10px;font-size:16px}.artist-portal-copy strong{font-size:14px}.artist-portal-copy small{font-size:9px}.artist-portal-arrow{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.artist-portal-tab,.artist-portal-tab:after{transition:none}}
+</style>
+
 </head>
 <body>
 <header><div class="wrap nav">
@@ -157,6 +181,23 @@ footer{border-color:#d9cdb9;color:#786d5d}
 </div></section>
 
 <section class="dark-section" id="artist-inspiration"><div class="wrap"><div class="section-head"><div class="eyebrow">Behind the art</div><h2>A glimpse into the creative world</h2><p>Sketching tools, paper textures and the little details that bring a portrait to life. These are inspiration visuals, not customer commissions.</p></div><div class="sketch-style-grid inspiration-grid"><article class="sketch-style-card"><img class="inspiration-photo" src="https://images.unsplash.com/photo-1758521232750-909a8b065963?auto=format&fit=crop&fm=jpg&q=80&w=1000" alt="Artist working on a pencil portrait" loading="lazy"><h3>The Drawing Process</h3><p>A close-up look at pencil work and creative practice.</p></article><article class="sketch-style-card"><div class="inspiration-visual paper-visual" role="img" aria-label="Pencil sketchbook and drawing tools illustration"><span class="paper-sheet"></span><span class="paper-pencil"></span><span class="paper-caption">STUDY • SHADE • CREATE</span></div><h3>Sketchbook Studies</h3><p>Practice lines, shading and careful observation.</p></article><article class="sketch-style-card"><div class="inspiration-visual portrait-visual" role="img" aria-label="Decorative pencil portrait illustration"><span class="portrait-oval"></span><span class="portrait-neck"></span><span class="portrait-caption">GRAPHITE PORTRAIT</span></div><h3>Portrait Details</h3><p>Fine lines and tonal depth make every portrait unique.</p></article></div><div style="text-align:center;margin-top:28px"></div></div></section>
+
+
+<section id="artist-portals">
+ <div class="wrap">
+  <div class="artist-portal-heading"><div class="eyebrow">Explore the artist world</div><h2>Discover Our Creative Portals</h2><p>Everything about the artist, artwork, reviews and bookings — beautifully organised in one place.</p></div>
+  <div class="artist-portal-grid" aria-label="Artist website portals">
+   <a class="artist-portal-tab" href="#home"><span class="artist-portal-icon">⌂</span><span class="artist-portal-copy"><strong>Home</strong><small>Back to the beginning</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="#artist"><span class="artist-portal-icon">✎</span><span class="artist-portal-copy"><strong>Meet Artist</strong><small>Know the sketch artist</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="#home-gallery"><span class="artist-portal-icon">▧</span><span class="artist-portal-copy"><strong>Sketch Gallery</strong><small>Explore selected artwork</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="reviews.html"><span class="artist-portal-icon">★</span><span class="artist-portal-copy"><strong>Reviews</strong><small>Customer feedback portal</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="#order"><span class="artist-portal-icon">✉</span><span class="artist-portal-copy"><strong>Order Sketch</strong><small>Request your custom art</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="#artist-inspiration"><span class="artist-portal-icon">✧</span><span class="artist-portal-copy"><strong>Art Inspiration</strong><small>Explore the creative process</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="social.html"><span class="artist-portal-icon">◎</span><span class="artist-portal-copy"><strong>Artist Social</strong><small>Instagram · Facebook · YouTube</small></span><span class="artist-portal-arrow">↗</span></a>
+   <a class="artist-portal-tab" href="https://wa.me/917565967174" target="_blank" rel="noopener"><span class="artist-portal-icon">☏</span><span class="artist-portal-copy"><strong>Contact Artist</strong><small>Connect on WhatsApp</small></span><span class="artist-portal-arrow">↗</span></a>
+  </div>
+ </div>
+</section>
 
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> <span class="gold">KUNWAR THE ART KING</span>. All rights reserved.</span><span>Created for art, memories & meaningful moments.</span></div><div class="wrap" style="text-align:center;margin-top:18px;padding-top:15px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;letter-spacing:.4px">Developed by <strong style="color:var(--gold);font-weight:700">Amrit Singh (Web Developer)</strong></div></footer>
