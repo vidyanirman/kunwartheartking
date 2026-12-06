@@ -12,10 +12,59 @@ header{border-bottom:1px solid #d9cdb9;background:#f8f3e9ed;position:sticky;top:
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:22px 0 55px}.card{position:relative;overflow:hidden;padding:30px;border-radius:18px;border:1px solid #d8c8ad;background:linear-gradient(145deg,#fffaf1,#eee5d7);box-shadow:0 16px 38px #6e57301a;min-height:285px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#b48b4b;box-shadow:0 20px 42px #6e57302a}.symbol{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font-size:30px;font-weight:700;color:#fff;background:linear-gradient(145deg,#b98b4b,#765027);box-shadow:0 8px 18px #76502733}.facebook .symbol{background:linear-gradient(145deg,#527fbd,#244b80)}.youtube .symbol{background:linear-gradient(145deg,#f05b52,#b91f1f)}.card h2{font:30px Georgia;margin:22px 0 8px}.card p{font-size:13px;color:#786d5d;line-height:1.7;max-width:390px}.handle{font-size:12px;color:#9b702f;font-weight:700;overflow-wrap:anywhere}.btn{display:inline-flex;align-items:center;justify-content:center;margin-top:20px;padding:13px 18px;border-radius:8px;background:linear-gradient(120deg,#e5c98f,#c39a56 55%,#a87932);color:#2e2418;font-size:13px;font-weight:800;border:1px solid #a87932;box-shadow:0 5px 14px #9e793322}.facebook .btn{background:linear-gradient(120deg,#7398c8,#315d94);border-color:#315d94;color:white}.youtube .btn{background:linear-gradient(120deg,#f06b60,#c32626);border-color:#b91f1f;color:white}.booking{text-align:center;padding:36px 20px 42px;margin-bottom:60px;border-radius:16px;background:linear-gradient(135deg,#eee3d0,#fffaf1);border:1px solid #d8c8ad}.booking h2{font:30px Georgia;margin:0 0 10px}.booking p{font-size:13px;line-height:1.7;color:#786d5d}.booking-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:#8b632b}.note{font-size:11px;color:#897d6c;margin-top:16px}
 footer{border-top:1px solid #d9cdb9;padding:22px 0;color:#786d5d;font-size:11px;text-align:center}
 @media(max-width:650px){.cards{grid-template-columns:1fr}.hero{padding:55px 0 28px}.card{min-height:260px;padding:24px}.brand{font-size:15px}.nav{height:68px}}
+
+/* Site theme switch */
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;padding:9px 12px;border:1px solid #b99a60;border-radius:8px;background:transparent;color:var(--gold,#a87932);font-size:11px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s}
+.theme-toggle:hover{background:#c9a45c18;border-color:#c9a45c}
+@media(max-width:560px){.theme-toggle{padding:8px 9px;font-size:10px}.nav{gap:8px}}
+html[data-theme="dark"] body{background:#11100e!important;background-image:radial-gradient(ellipse at 15% 8%,#4b3b211f,transparent 48%)!important;color:#f4efe5!important}
+html[data-theme="dark"] header{background:#11100eee!important;border-color:#39342c!important}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .back{color:#d0a85f!important}
+html[data-theme="dark"] .brand small,html[data-theme="dark"] footer{color:#b9b1a4!important}
+html[data-theme="dark"] .hero h1,html[data-theme="dark"] .section-title h2,html[data-theme="dark"] .booking h2,html[data-theme="dark"] .artist-portal-heading h2{color:#f4efe5!important}
+html[data-theme="dark"] .hero p,html[data-theme="dark"] .section-title p,html[data-theme="dark"] .booking p,html[data-theme="dark"] .note,html[data-theme="dark"] .artist-portal-heading p{color:#b9b1a4!important}
+html[data-theme="dark"] #artist-portals{background:radial-gradient(ellipse at 50% 0%,#c9a45c16,transparent 52%),#171512!important;border-color:#39342c!important}
+html[data-theme="dark"] #artist-portals:before{opacity:.2}
+html[data-theme="dark"] #artist-portals .artist-portal-heading .eyebrow{color:#e0bd78!important}
+html[data-theme="dark"] .photo-card,html[data-theme="dark"] .card{background:linear-gradient(145deg,#29241b,#171512)!important;border-color:#66512f!important;color:#f4efe5!important}
+html[data-theme="dark"] .photo-card figcaption,html[data-theme="dark"] .card p{color:#b9b1a4!important}
+html[data-theme="dark"] .review-area{background:#171512!important;border-color:#39342c!important}
+html[data-theme="dark"] .review{background:#1d1a16!important;border-color:#39342c!important;color:#f4efe5!important}
+html[data-theme="dark"] .review p{color:#ddd3c4!important}
+html[data-theme="dark"] .empty-note{border-color:#6d5835!important;color:#b9b1a4!important}
+html[data-theme="dark"] .booking{background:linear-gradient(135deg,#242019,#171512)!important;border-color:#66512f!important;color:#f4efe5!important}
+html[data-theme="dark"] footer{border-color:#39342c!important}
+html[data-theme="dark"] .theme-toggle{color:#f0cf86;border-color:#80663a}
+@media(max-width:560px){.nav .theme-toggle{order:3}}
 </style>
+<script>
+(function(){
+  try {
+    const saved = localStorage.getItem("kunwar-site-theme");
+    if(saved === "dark") document.documentElement.setAttribute("data-theme","dark");
+  } catch(e) {}
+  window.toggleSiteTheme = function(){
+    const dark = document.documentElement.getAttribute("data-theme") !== "dark";
+    if(dark) document.documentElement.setAttribute("data-theme","dark");
+    else document.documentElement.removeAttribute("data-theme");
+    try { localStorage.setItem("kunwar-site-theme", dark ? "dark" : "normal"); } catch(e) {}
+    document.querySelectorAll("[data-theme-toggle]").forEach(function(button){
+      button.textContent = dark ? "☀ Light mode" : "☾ Dark mode";
+      button.setAttribute("aria-pressed", dark ? "true" : "false");
+    });
+  };
+  document.addEventListener("DOMContentLoaded",function(){
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    document.querySelectorAll("[data-theme-toggle]").forEach(function(button){
+      button.textContent = dark ? "☀ Light mode" : "☾ Dark mode";
+      button.setAttribute("aria-pressed", dark ? "true" : "false");
+    });
+  });
+})();
+</script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="index.html">KUNWAR THE ART KING<small>THE ART OF YOUR MEMORIES</small></a><a class="back" href="index.html">← Back to Home</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="index.html">KUNWAR THE ART KING<small>THE ART OF YOUR MEMORIES</small></a><div style="display:flex;align-items:center;gap:10px"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch website theme" onclick="toggleSiteTheme()">☾ Dark mode</button><a class="back" href="index.html">← Back to Home</a></div></div></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">Stay connected</div><h1>Follow the art. <span style="color:#a87932;font-style:italic">Meet the artist.</span></h1><p>Explore Shyam Singh's social profiles, discover sketch inspiration and get in touch to discuss a personalised artwork or booking.</p></section>
 <section class="cards" aria-label="Artist social profiles">
