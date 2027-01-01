@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vidyanirman.github.io/kunwartheartking/sitemap.xml
